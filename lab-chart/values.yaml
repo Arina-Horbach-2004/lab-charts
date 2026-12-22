@@ -1,4 +1,5 @@
 replicaCount: 1
+
 image:
   repository: ghcr.io/arina-horbach-2004/lab-app
-  tag: "latest"
+  tag: "0.0.1"
